@@ -167,8 +167,7 @@ body {
 
     display: flex;
     align-items: center;
-
-    gap: clamp(24px, 2.6vw, 46px);
+    gap: clamp(18px, 2vw, 34px);
 }
 
 .nea-global-header__desktop-nav > a {
@@ -193,6 +192,8 @@ body {
 
 .nea-global-header__desktop-nav > a:not(
     .nea-global-header__catalog-desktop
+):not(
+    .nea-global-header__pay-invoice
 )::after {
     content: "";
 
@@ -211,8 +212,40 @@ body {
 
 .nea-global-header__desktop-nav > a:not(
     .nea-global-header__catalog-desktop
+):not(
+    .nea-global-header__pay-invoice
 ):hover::after {
     right: 0;
+}
+
+.nea-global-header__pay-invoice {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #b70707 !important;
+    font-weight: 700 !important;
+    line-height: 1.1;
+}
+
+.nea-global-header__desktop-nav > .nea-global-header__pay-invoice {
+    min-height: 50px;
+    margin-left: 2px;
+    padding-left: 24px;
+
+    border-left: 1px solid #999999;
+}
+
+.nea-global-header__pay-invoice img {
+    display: block;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+}
+
+.nea-global-header__pay-invoice > span {
+    display: flex;
+    flex-direction: column;
 }
 
 
@@ -415,6 +448,12 @@ body {
     transform: translateX(-4px);
 }
 
+.nea-global-header__mobile-nav .nea-global-header__pay-invoice {
+    flex-direction: row;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
 
 /* =========================================================
    ACTIVE PAGE
@@ -422,12 +461,16 @@ body {
 
 .nea-global-header__desktop-nav > a.is-active:not(
     .nea-global-header__catalog-desktop
+):not(
+    .nea-global-header__pay-invoice
 ) {
     color: #921919;
 }
 
 .nea-global-header__desktop-nav > a.is-active:not(
     .nea-global-header__catalog-desktop
+):not(
+    .nea-global-header__pay-invoice
 )::after {
     right: 0;
 }

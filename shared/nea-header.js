@@ -92,6 +92,20 @@
                     Contact
                 </a>
 
+                <a
+                    class="nea-global-header__pay-invoice"
+                    href="https://www.nationalexterioraccess.com/payments"
+                >
+                    <img
+                        src="https://catalog.nationalexterioraccess.com/Assets/national-payment-icon.svg"
+                        alt=""
+                    >
+                    <span>
+                        <span>Pay</span>
+                        <span>Invoice</span>
+                    </span>
+                </a>
+
 
                 <!-- Catalog CTA - Desktop
                 <a
@@ -162,6 +176,20 @@
 
             <a href="https://www.nationalexterioraccess.com/contact">
                 Contact
+            </a>
+
+            <a
+                class="nea-global-header__pay-invoice"
+                href="https://www.nationalexterioraccess.com/payments"
+            >
+                <img
+                    src="https://catalog.nationalexterioraccess.com/Assets/national-payment-icon.svg"
+                    alt=""
+                >
+                <span>
+                    <span>Pay</span>
+                    <span>Invoice</span>
+                </span>
             </a>
 
         </nav>
