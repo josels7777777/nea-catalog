@@ -221,8 +221,7 @@ body {
 .nea-global-header__pay-invoice {
     display: inline-flex !important;
     align-items: center !important;
-    gap: 14px !important;
-
+    gap: 8px !important;
     color: #b70707 !important;
     font-weight: 700 !important;
     line-height: 1.1;
