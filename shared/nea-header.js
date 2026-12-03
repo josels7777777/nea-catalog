@@ -100,9 +100,8 @@
                         src="https://catalog.nationalexterioraccess.com/Assets/national-payment-icon.svg"
                         alt=""
                     >
-                    <span>
-                        <span>Pay</span>
-                        <span>Invoice</span>
+                    <span class="nea-global-header__pay-invoice-label">
+                        Pay<br>Invoice
                     </span>
                 </a>
 
@@ -186,9 +185,8 @@
                     src="https://catalog.nationalexterioraccess.com/Assets/national-payment-icon.svg"
                     alt=""
                 >
-                <span>
-                    <span>Pay</span>
-                    <span>Invoice</span>
+                <span class="nea-global-header__pay-invoice-label">
+                    Pay<br>Invoice
                 </span>
             </a>
 

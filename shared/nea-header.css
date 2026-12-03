@@ -219,9 +219,9 @@ body {
 }
 
 .nea-global-header__pay-invoice {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
+    display: inline-flex !important;
+    align-items: center !important;
+    gap: 14px !important;
 
     color: #b70707 !important;
     font-weight: 700 !important;
@@ -229,11 +229,11 @@ body {
 }
 
 .nea-global-header__desktop-nav > .nea-global-header__pay-invoice {
-    min-height: 50px;
-    margin-left: 2px;
-    padding-left: 24px;
+    min-height: 50px !important;
+    margin-left: 2px !important;
+    padding-left: 24px !important;
 
-    border-left: 1px solid #999999;
+    border-left: 1px solid #999999 !important;
 }
 
 .nea-global-header__pay-invoice img {
@@ -243,9 +243,11 @@ body {
     flex-shrink: 0;
 }
 
-.nea-global-header__pay-invoice > span {
-    display: flex;
-    flex-direction: column;
+.nea-global-header__pay-invoice .nea-global-header__pay-invoice-label {
+    display: inline-block !important;
+    color: #b70707 !important;
+    font: inherit !important;
+    line-height: 1.1 !important;
 }
 
 
