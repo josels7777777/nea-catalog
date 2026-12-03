@@ -229,17 +229,29 @@ body {
 }
 
 .nea-global-header__desktop-nav > .nea-global-header__pay-invoice {
-    min-height: 50px !important;
+    position: relative;
+    min-height: 42px !important;
     margin-left: 2px !important;
-    padding-left: 24px !important;
+    padding-left: 22px !important;
 
-    border-left: 1px solid #999999 !important;
+    font-size: 18px !important;
+}
+
+.nea-global-header__desktop-nav > .nea-global-header__pay-invoice::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 1px;
+    height: 24px;
+    background: #999999;
+    transform: translateY(-50%);
 }
 
 .nea-global-header__pay-invoice img {
     display: block;
-    width: 40px;
-    height: 40px;
+    width: 28px;
+    height: 28px;
     flex-shrink: 0;
 }
 

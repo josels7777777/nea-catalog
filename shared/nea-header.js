@@ -101,7 +101,7 @@
                         alt=""
                     >
                     <span class="nea-global-header__pay-invoice-label">
-                        Pay<br>Invoice
+                        Pay Invoice
                     </span>
                 </a>
 
@@ -186,7 +186,7 @@
                     alt=""
                 >
                 <span class="nea-global-header__pay-invoice-label">
-                    Pay<br>Invoice
+                    Pay Invoice
                 </span>
             </a>
 
